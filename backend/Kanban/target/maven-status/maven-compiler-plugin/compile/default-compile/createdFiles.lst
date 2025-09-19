@@ -1,0 +1,12 @@
+com\hivetech\Kanban\service\KanbanServiceImpl.class
+com\hivetech\Kanban\controller\KanbanController.class
+com\hivetech\Kanban\model\Task.class
+com\hivetech\Kanban\enums\Status.class
+com\hivetech\Kanban\service\mapper\TaskMapper.class
+com\hivetech\Kanban\config\CorsConfig$1.class
+com\hivetech\Kanban\KanbanApplication.class
+com\hivetech\Kanban\dto\TaskDTO.class
+com\hivetech\Kanban\service\mapper\TaskMapperImpl.class
+com\hivetech\Kanban\config\CorsConfig.class
+com\hivetech\Kanban\factory\TaskFactory.class
+com\hivetech\Kanban\service\KanbanService.class
